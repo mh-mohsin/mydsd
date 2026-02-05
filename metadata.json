@@ -1,0 +1,7 @@
+{
+  "name": "Digital Study Diary (ডিজিটাল স্টাডি ডায়েরি)",
+  "description": "A comprehensive study tracking and analysis platform for students with integrated admin monitoring, role-based access, and detailed progress reporting in Bengali.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
